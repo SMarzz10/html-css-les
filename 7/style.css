@@ -1,0 +1,61 @@
+/* .box {
+  display: block;
+  background: skyblue;
+  padding: 20px;
+  margin: 10px;
+} */
+
+/* .box {
+  display: inline;
+  background: pink;
+  padding: 20px;
+} */
+
+/* .box {
+  display: inline-block;
+  width: 120px;
+  height: 120px;
+
+  background: orange;
+  margin: 10px;
+
+  text-align: center;
+  line-height: 120px;
+} */
+
+/* .box {
+  width: 150px;
+  height: 150px;
+
+  background: purple;
+  color: white;
+
+  position: static; relative */
+/* 
+  top: 30px;
+  left: 50px;
+
+  text-align: center;
+  line-height: 150px;
+} */
+
+.parent {
+  width: 400px;
+  height: 300px;
+
+  background: lightblue;
+
+  position: relative;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+
+  background: red;
+
+  position: absolute;
+
+  top: 0;
+  right: 0;
+}

@@ -1,0 +1,53 @@
+.container {
+    border: 5px solid red;
+    width: auto; /* auto artinya menyesuaikan dengan lebar web */
+    /* height: 50vh; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.element1 {
+    background-color: aquamarine;
+    border: 3px solid #ffa600;
+    border-radius: 10px;
+    height: 100px;
+    width: 100px;
+}
+
+.element2 {
+    background-color: #700d19;
+    border: 3px solid #ffa600;
+    border-radius: 10px;
+    height: 100px;
+    width: 100px;
+    /* margin-top: 100px;
+    padding-left: 20px; */
+}
+
+.element3 {
+    background-color: rgb(66, 55, 129);
+    border: 3px solid #ffa600;
+    border-radius: 10px;
+    height: 100px;
+    width: 100px;
+}
+
+.btn {
+    border: 5px solid hsl(43, 84%, 46%);
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+button {
+    width: 30%;
+    font-size: 1.2em;
+    border-radius: 10px;
+    /* text-align: center; */
+}
+
+button:hover {
+    background-color: #ffa600;
+    transition-property: background-color, border-radius;
+    transition-duration: 5s;
+    /* transition-delay: 2s; */
+}

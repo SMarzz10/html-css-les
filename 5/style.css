@@ -1,0 +1,37 @@
+h2 {
+    color:brown;
+    font-weight: 200;
+    font-family: sans-serif;
+}
+
+ul {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:chocolate;
+}
+
+ol {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color:#044969;
+}
+
+body {
+    font-family: monospace;
+}
+
+* {
+    text-align: center;
+}
+
+.movies {
+    letter-spacing: 5px;
+}
+
+.foods {
+    border: 3px solid blue;
+    color:black
+}
+
+#sambal {
+    color: red;
+    font-size: 30px;
+}

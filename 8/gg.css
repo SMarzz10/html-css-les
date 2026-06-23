@@ -1,0 +1,13 @@
+.navbar .box-navbar .menu-navbar{
+    display: flex;
+}
+
+.navbar .box-navbar .menu-navbar{
+    list-style-type: none;
+    margin-inline: 5px;
+}
+
+.navbar .box-navbar .menu-navbar{
+    text-decoration: none;
+    color: black;
+}

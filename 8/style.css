@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f7f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: #fff;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+header .logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #0099cc;
+}
+
+nav a {
+  margin: 0 15px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.intro-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e2f0ef;
+  padding: 60px 40px;
+  flex-wrap: wrap;
+}
+
+.intro-text h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.intro-text button {
+  background: #0099cc;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1em;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.intro-text button:hover {
+  background: #0077aa;
+}
+
+.intro-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.product-section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.product-section h3 {
+  font-size: 1.8em;
+  margin-bottom: 30px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.product-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.feedback-section {
+  background: #e2f0ef;
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.feedback-section h3 {
+  font-size: 1.5em;
+}
+
+.feedback-section form {
+  margin-top: 20px;
+}
+
+.feedback-section input {
+  padding: 12px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+.feedback-section button {
+  padding: 12px 20px;
+  background: #0099cc;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer {
+  background: #fff;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-top: 1px solid #ccc;
+}
+
+.footer-logo {
+  font-weight: bold;
+  font-size: 1.5em;
+  color: #0099cc;
+}
+
+.footer-links p {
+  margin-bottom: 10px;
+}
+
+.footer-column {
+  min-width: 150px;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .intro-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .intro-image {
+    margin-top: 30px;
+  }
+  footer {
+    flex-direction: column;
+    align-items: center;
+  }
+}

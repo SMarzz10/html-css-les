@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>layout</title>
+</head>
+<body>
+    <h1 style="text-align: center; color:#b81111">Contoh Penempatan Elemen Menggunakan Layout</h1>
+    <div style="display: flex; border: 2px solid #b81111; height: 200px;">
+        <div style="background-color: lightblue; width: 100px; height: 100px; margin: auto;">
+            Kotak Tengah
+        </div>
+        <div style="background-color: lightgreen; width: 100px; height: 100px; margin: auto;">
+            Kotak Kiri
+        </div>
+        <div style="background-color: lightcoral; width: 100px; height: 100px; margin: auto;">
+            Kotak Kanan 
+        </div>
+    </div>
+
+    <!-- CONTOH DENGAN DISPLAY GRID-->
+    <h2 style="text-align: center; color:#b81111">Contoh Penempatan Elemen Menggunakan Display Lain</h2>
+    <div style="display: grid; border: 2px solid #b81111; height: 200px; grid-template-columns: repeat(3, 1fr);">
+        <div style="background-color: lightblue; height: 100px; margin: auto;">
+            Kotak Tengah
+        </div>
+        <div style="background-color: lightgreen; height: 100px; margin: auto;">
+            Kotak Kiri
+        </div>
+        <div style="background-color: lightcoral; height: 100px; margin: auto;">
+            Kotak Kanan 
+        </div>
+    </div>
+
+    <!-- DISPLAY DAN JUSTIFY CONTENT -->
+    <h2 style="text-align: center; color:#b81111">Contoh Penempatan Elemen Menggunakan
+    Justify Content</h2>
+    <div style="display: flex; justify-content: flex-start; border: 2px solid #b81111; height: 200px;">
+        <div style="background-color: lightblue; width: 100px; height: 100px; margin: auto;">
+            Kotak Tengah
+        </div>
+        <div style="background-color: lightgreen; width: 100px; height: 100px; margin: auto;">
+            Kotak Kiri
+        </div>
+        <div style="background-color: lightcoral; width: 100px; height: 100px; margin: auto;">
+            Kotak Kanan 
+        </div>
+    </div>
+
+    <!-- DISPLAY YANG LAINNYA -->
+    <h2 style="text-align: center; color:#b81111">Contoh Penempatan Elemen Menggunakan Layout Lain</h2>
+    <div style="display: block; justify-content: space-evenly; 2px solid #b81111; height: 200px; text-align: center;">
+        <div style="background-color: lightblue; width: 100px; height: 100px; display: inline-block; margin-top: 50px;">
+            Kotak Tengah
+        </div>
+        <div style="background-color: lightgreen; width: 100px; height: 100px; display: inline-block; margin-top: 50px;">
+            Kotak Kiri
+        </div>
+        <div style="background-color: lightcoral; width: 100px; height: 100px; display: inline-block; margin-top: 50px;">
+            Kotak Kanan 
+        </div>
+    </div>
+
+    <!-- DISPLAY YANG LAINNYA -->
+    <h2 style="text-align: center; color:#b81111">Contoh Penempatan Elemen Menggunakan Layout Lain</h2>
+    <div style="display: table; border: 2px solid #b81111; height: 200px; width: 100%;">
+        <div style="display: table-cell; vertical-align: middle; text-align: center;">
+            <div style="background-color: lightblue; width: 100px; height: 100px; display: inline-block; margin: 0 10px;">
+                Kotak Tengah
+            </div>
+            <div style="background-color: lightgreen; width: 100px; height: 100px; display: inline-block; margin: 0 10px;">
+                Kotak Kiri
+            </div>
+            <div style="background-color: lightcoral; width: 100px; height: 100px; display: inline-block; margin: 0 10px;">
+                Kotak Kanan 
+            </div>
+        </div>  
+    </div>
+    
+</body>
+</html>

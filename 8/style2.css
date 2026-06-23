@@ -1,0 +1,41 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: top;
+
+}
+
+.container2 {
+    /* background: bisque; */
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    /* height: 300px; */
+    gap: 10px;
+    font-size: 12px;
+}
+
+/* .box1 {
+    background: #A5CF83;
+}
+
+.box2 {
+    background: #24B1B1;
+}
+
+.box3 {
+    background: #303841;
+}
+
+.box4 {
+    background: #792CA2;
+}
+
+.box5 {
+    background: #4F252E;
+} */
+
+h1 {
+    border: 3px solid green;
+    border-radius: 50%;
+}

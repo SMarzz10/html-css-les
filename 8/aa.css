@@ -1,0 +1,26 @@
+.container {
+    display :flex;
+    justify-content: space-between;
+}
+
+.container > div {
+    flex: 1;
+}
+
+.home{
+    background-color: aqua;
+    margin-left: auto;
+}
+
+.search{
+    background-color: blue;
+    margin-left: auto;
+}
+
+.menu{
+    background-color: blueviolet;
+    margin-left: auto;
+}
+
+
+
